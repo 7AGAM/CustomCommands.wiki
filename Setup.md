@@ -3,7 +3,7 @@
 ## Go to the config.yml
 ### Add new commands:
 
-Conifg.yml:
+config.yml:
 
 CustomCommands: `Don't touch` <br>
   &nbsp; &nbsp; example:  `Name of the command (/example)` <br>
