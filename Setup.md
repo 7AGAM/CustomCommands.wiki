@@ -2,14 +2,4 @@
 
 ## Go to the config.yml
 
-> # [CustomCommand] Create own commands
-
-# All custom commands
-# Create your own commands here
-CustomCommands: # Don't touch this!
-  example: # Command trigger (/example)
-    command: 'tps' # The command to be executed
-    message: 'Example'  # A message
-
-
-Version: 3 # Don't touch this!
+https://github.com/7AGAM/CustomCommands/wiki/Setup/_edit#
