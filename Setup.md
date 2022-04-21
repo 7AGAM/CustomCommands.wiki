@@ -2,7 +2,7 @@
 
 ## Go to the config.yml
 
-`# [CustomCommand] Create own commands
+> # [CustomCommand] Create own commands
 
 # All custom commands
 # Create your own commands here
@@ -12,4 +12,4 @@ CustomCommands: # Don't touch this!
     message: 'Example'  # A message
 
 
-Version: 3 # Don't touch this!`
+Version: 3 # Don't touch this!
