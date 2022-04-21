@@ -1,15 +1,13 @@
 # Setup
 
 ## Go to the config.yml
+### Add new commands:
 
-# [CustomCommand] Create own commands
+Conifg.yml:
 
-# All custom commands
-# Create your own commands here
-CustomCommands: # Don't touch this!
-  example: # Command trigger (/example)
-    command: 'tps' # The command to be executed
-    message: 'Example'  # A message
+CustomCommands: `Don't touch` 
+  example:  `Name of the command (/example)`
+    command: 'tps' `The command that will be executed, for command aliases (You can remove this)`
+    message: 'Example' `The message that will be send (You can use color codes)` 
 
 
-Version: 3 # Don't touch this!#
